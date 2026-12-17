@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090b0a">
+  <meta name="description" content="KINETIC — The complete fitness ecosystem.">
+  <title>KINETIC — Fitness, in motion.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="#" data-page="feed" aria-label="KINETIC home"><span class="brand-mark">K</span><span>KINETIC<span class="brand-dot">.</span></span></a>
+      <div class="side-label">WORKSPACE</div>
+      <nav class="side-nav" aria-label="Main navigation">
+        <button class="nav-item active" data-page="feed"><span class="nav-icon">⌂</span>Feed</button>
+        <button class="nav-item" data-page="explore"><span class="nav-icon">◎</span>Explore</button>
+        <button class="nav-item record-link" data-page="record"><span class="nav-icon">⌁</span>Record activity</button>
+        <button class="nav-item" data-page="squads"><span class="nav-icon">♧</span>Squads</button>
+        <button class="nav-item" data-page="you"><span class="nav-icon">◉</span>You</button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="phase-card"><span class="eyebrow">BUILD STATUS</span><strong>Phase 01</strong><p>Foundation & core platform</p><div class="progress"><i></i></div></div>
+        <div class="side-foot">MOVE WITH PURPOSE.</div>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <button class="mobile-brand" data-page="feed"><span class="brand-mark">K</span>KINETIC<span class="brand-dot">.</span></button>
+        <div class="top-context"><span class="live-dot"></span> YOUR FITNESS SPACE</div>
+        <div class="top-actions"><button class="icon-button" id="themeHint" aria-label="Interface information">?</button><button class="avatar" data-page="you" aria-label="Open profile">Y</button></div>
+      </header>
+
+      <section class="page active" id="page-feed">
+        <div class="welcome-row">
+          <div><div class="eyebrow">THURSDAY · YOUR NEXT CHAPTER</div><h1>Make every move<br><span>count.</span></h1><p class="lead">Your fitness journey starts with one step. Build consistency, find your people, and keep moving.</p></div>
+          <div class="hero-orb"><div class="orb-ring"></div><div class="orb-core">K<span>.</span></div><span class="orb-caption">IN MOTION</span></div>
+        </div>
+        <div class="quick-grid">
+          <button class="quick-card lime-card" data-page="record"><span class="quick-symbol">↗</span><span class="eyebrow">READY WHEN YOU ARE</span><strong>Record an activity</strong><span class="quick-bottom">Start your session <b>→</b></span></button>
+          <button class="quick-card" data-page="explore"><span class="quick-symbol">⌖</span><span class="eyebrow">FIND YOUR NEXT ROUTE</span><strong>Explore new paths</strong><span class="quick-bottom">Discover places <b>→</b></span></button>
+          <button class="quick-card" data-page="squads"><span class="quick-symbol">♧</span><span class="eyebrow">BETTER TOGETHER</span><strong>Find your squad</strong><span class="quick-bottom">Meet your community <b>→</b></span></button>
+        </div>
+        <div class="section-heading"><div><div class="eyebrow">YOUR SPACE</div><h2>Community feed</h2></div><span class="tag">PHASE 01 PREVIEW</span></div>
+        <div class="empty-panel"><div class="empty-icon">◌</div><h3>Your feed starts here.</h3><p>When community features are connected, posts from people and squads you follow will appear here. No sample activity is being shown.</p><button class="outline-button" data-page="squads">Explore squads <span>→</span></button></div>
+      </section>
+
+      <section class="page" id="page-explore">
+        <div class="page-intro"><div class="eyebrow">DISCOVER · GET OUT THERE</div><h1>Find your <span>next route.</span></h1><p class="lead">A place to discover routes, events, and new ways to move. Discovery tools are planned for a later phase.</p></div>
+        <div class="feature-banner"><div><span class="eyebrow">EXPLORE THE POSSIBILITIES</span><h2>Every route has<br>a starting point.</h2><p>Route discovery, saved places, route details, and community recommendations will live here.</p></div><div class="map-art"><div class="map-grid"></div><svg viewBox="0 0 300 220" role="img" aria-label="Decorative route illustration"><path d="M18 185 C65 170 48 130 100 128 S142 70 178 92 S218 35 280 20" fill="none" stroke="#c5ff00" stroke-width="3" stroke-dasharray="7 7"/><circle cx="18" cy="185" r="7" fill="#c5ff00"/><circle cx="280" cy="20" r="7" fill="#c5ff00"/></svg><span class="map-label">ROUTE PREVIEW</span></div></div>
+        <div class="section-heading"><div><div class="eyebrow">COMING IN A FUTURE PHASE</div><h2>Explore toolkit</h2></div></div>
+        <div class="tile-grid"><article class="info-tile"><span>01 / ROUTES</span><h3>Route discovery</h3><p>Find and save routes that fit your activity.</p></article><article class="info-tile"><span>02 / EVENTS</span><h3>Local events</h3><p>Discover community runs and fitness events.</p></article><article class="info-tile"><span>03 / COLLECTIONS</span><h3>Saved places</h3><p>Keep useful routes together in one place.</p></article></div>
+      </section>
+
+      <section class="page" id="page-record">
+        <div class="page-intro"><div class="eyebrow">ACTIVITY · YOUR EFFORT, YOUR STORY</div><h1>Start where <span>you are.</span></h1><p class="lead">Choose an activity to see the recording experience planned for KINETIC.</p></div>
+        <div class="record-layout"><div class="record-panel"><div class="record-top"><span class="eyebrow">ACTIVITY SELECTOR</span><span class="tag">PREVIEW</span></div><div class="activity-options"><button class="activity-option selected" data-activity="Run"><span>↗</span><b>Run</b></button><button class="activity-option" data-activity="Walk"><span>⌁</span><b>Walk</b></button><button class="activity-option" data-activity="Cycle"><span>◉</span><b>Cycle</b></button><button class="activity-option" data-activity="Other"><span>＋</span><b>Other</b></button></div><div class="record-visual"><div class="pulse-line"></div><div class="record-center"><span class="record-dot"></span><strong id="selectedActivity">RUN</strong><small>READY FOR YOUR NEXT SESSION</small></div></div><p class="muted-note">Live GPS tracking, route recording, pause/resume, and activity saving require a secure backend and device-location integration. They are not activated in this preview.</p></div><div class="record-aside"><span class="eyebrow">DESIGNED FOR MOVEMENT</span><h2>Capture more than distance.</h2><ul><li>Activity duration and distance</li><li>Route and elevation data</li><li>Personal activity history</li><li>Shareable activity summaries</li></ul><span class="tag">PLANNED CAPABILITIES</span></div></div>
+      </section>
+
+      <section class="page" id="page-squads">
+        <div class="page-intro"><div class="eyebrow">COMMUNITY · FIND YOUR PEOPLE</div><h1>Stronger <span>together.</span></h1><p class="lead">Create a crew around a shared goal. Squad creation and member management are part of the KINETIC roadmap.</p></div>
+        <div class="squad-hero"><div><span class="eyebrow">SQUADS</span><h2>Progress is better<br>when it’s shared.</h2><p>Build a team, set a collective target, and celebrate every milestone.</p><button class="lime-button" id="squadInfo">What’s planned <span>↗</span></button></div><div class="squad-graphic"><div class="squad-circle c1">K</div><div class="squad-circle c2">+</div><div class="squad-circle c3">GO</div><div class="squad-caption">ONE TEAM<br>ONE DIRECTION</div></div></div>
+        <div class="tile-grid"><article class="info-tile"><span>01 / PEOPLE</span><h3>Members & roles</h3><p>Invite members and manage squad responsibilities.</p></article><article class="info-tile"><span>02 / GOALS</span><h3>Shared targets</h3><p>Set distance, consistency, or activity goals together.</p></article><article class="info-tile"><span>03 / RANKINGS</span><h3>Leaderboards</h3><p>Celebrate participation and team achievements.</p></article></div>
+      </section>
+
+      <section class="page" id="page-you">
+        <div class="page-intro"><div class="eyebrow">ATHLETE SPACE · YOUR PROFILE</div><h1>Your journey. <span>Your pace.</span></h1><p class="lead">Set up your identity and decide how you want to show up in the KINETIC community.</p></div>
+        <div class="profile-layout"><div class="profile-card"><div class="profile-avatar">Y</div><span class="eyebrow">YOUR PROFILE PREVIEW</span><h2>Your name</h2><p class="muted-note">Add a short bio and your fitness interests when profile editing is connected.</p><span class="tag">NEW MEMBER</span></div><div class="settings-card"><div class="section-heading"><div><div class="eyebrow">ACCOUNT</div><h2>Profile foundation</h2></div></div><div class="setting-row"><div><b>Display name</b><small>How your name appears</small></div><span>Not set</span></div><div class="setting-row"><div><b>Username</b><small>Your unique KINETIC handle</small></div><span>Not set</span></div><div class="setting-row"><div><b>Bio & interests</b><small>Tell the community what moves you</small></div><span>Not set</span></div><div class="setting-row"><div><b>Privacy</b><small>Profile visibility preferences</small></div><span>To configure</span></div><p class="muted-note">Profile data is not saved in this frontend preview. Account persistence and secure authentication must be implemented server-side.</p></div></div>
+      </section>
+
+      <footer class="footer"><span>© 2026 KINETIC</span><span>THE COMPLETE FITNESS ECOSYSTEM</span><span>BUILT TO MOVE.</span></footer>
+    </main>
+  </div>
+  <nav class="mobile-nav" aria-label="Mobile navigation"><button class="active" data-page="feed"><span>⌂</span>Feed</button><button data-page="explore"><span>◎</span>Explore</button><button class="mobile-record" data-page="record"><span>⌁</span></button><button data-page="squads"><span>♧</span>Squads</button><button data-page="you"><span>◉</span>You</button></nav>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
